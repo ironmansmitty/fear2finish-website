@@ -104,10 +104,10 @@
 /* v17 Plan finder quiz, copy-link, social click tracking */
 (function () {
   var plans = {
-    starting: ["Starting Line — $49/mo", "Beginner structure, weekly accountability, and habit-building. Perfect for your first finish line."],
-    foundation: ["Foundation — $99/mo", "Personalized TrainingPeaks programming with monthly adjustments for your first major goal."],
-    performance: ["Performance — $179/mo", "Custom weekly programming, TrainingPeaks feedback, and race strategy for a breakthrough result."],
-    elite: ["Elite Transformation — $249/mo", "Weekly calls, full race planning, fueling guidance, and premium accountability."]
+    starting: ["Starting Line — $79/mo", "Beginner structure, weekly accountability, and habit-building. Perfect for your first finish line."],
+    foundation: ["Foundation — $149/mo", "Personalized TrainingPeaks programming with monthly adjustments for your first major goal."],
+    performance: ["Performance — $249/mo", "Custom weekly programming, TrainingPeaks feedback, and race strategy for a breakthrough result."],
+    elite: ["Elite Transformation — $349/mo", "Weekly calls, full race planning, fueling guidance, and premium accountability."]
   };
   var quiz = document.querySelector('.quiz-card');
   if (quiz) {
