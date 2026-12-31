@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://fear2finishendurance.com/sitemap.xml
-
+# redeploy 2026-12-31 accountability launch
