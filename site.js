@@ -107,6 +107,7 @@
     starting: ["Starting Line — $79/mo", "Beginner structure, weekly accountability, and habit-building. Perfect for your first finish line."],
     foundation: ["Foundation — $149/mo", "Personalized TrainingPeaks programming with monthly adjustments for your first major goal."],
     performance: ["Performance — $249/mo", "Custom weekly programming, TrainingPeaks feedback, and race strategy for a breakthrough result."],
+    accountability: ["Show Up: Accountability Partner — from $149/mo", "You don't need a plan, you need a partner. Daily check-ins, daily calls, or Coach Smitty showing up with you. Only 5 spots — see accountability.html."],
     elite: ["Elite Transformation — $349/mo", "Weekly calls, full race planning, fueling guidance, and premium accountability."]
   };
   var quiz = document.querySelector('.quiz-card');
