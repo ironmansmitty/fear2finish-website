@@ -8,15 +8,15 @@
   <link rel="canonical" href="https://fear2finishendurance.com/tools" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Fear 2 Finish Endurance" />
-  <meta property="og:title" content="Coaching | Fear 2 Finish Endurance" />
+  <meta property="og:title" content="Free Triathlon + Running Calculators | Fear 2 Finish Endurance" />
   <meta property="og:description" content="Fear 2 Finish coaching packages — Starting Line, Performance, and consultations for triathletes and runners." />
   <meta property="og:url" content="https://fear2finishendurance.com/tools" />
   <meta property="og:image" content="https://fear2finishendurance.com/coach-anthony-smith.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#0A0A0A" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css?v=43" />
-  <link rel="stylesheet" href="editorial.css?v=43" />
+  <link rel="stylesheet" href="styles.css?v=47" />
+  <link rel="stylesheet" href="editorial.css?v=47" />
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-MYF50GP6S4"></script>
   <script>
@@ -87,54 +87,54 @@
 <div class="ed-acc-grid" style="grid-template-columns:1fr 1fr">
 <div class="ed-acc-card tool-card" data-category="run pace" data-search="run pace">
 <p class="tag">Pace Calculator</p>
-<h3 style="margin:12px 0">Your training paces</h3>
+<h2 style="margin:12px 0;font-size:22px">Your training paces</h2>
 <label>Race distance<br><select id="pace-dist" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px">
 <option value="3.10686">5K</option><option value="6.21371">10K</option><option value="13.1094" selected>Half Marathon</option><option value="26.2188">Marathon</option></select></label>
 <label>Goal time (h:mm:ss)<br><input id="pace-time" value="1:45:00" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcPace()">Calculate Paces</button>
-<div id="pace-out" style="margin-top:18px;line-height:1.9"></div>
+<div id="pace-out" style="margin-top:18px;line-height:1.9" aria-live="polite"></div>
 </div>
 <div class="ed-acc-card tool-card" data-category="fueling nutrition" data-search="fueling nutrition">
 <p class="tag">Fuel Calculator</p>
-<h3 style="margin:12px 0">Your race fueling</h3>
+<h2 style="margin:12px 0;font-size:22px">Your race fueling</h2>
 <label>Body weight (lb)<br><input id="fuel-wt" type="number" value="165" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <label>Race duration (hours)<br><input id="fuel-hrs" type="number" step="0.5" value="3" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <label>Conditions<br><select id="fuel-heat" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px">
 <option value="0.85">Cool</option><option value="1" selected>Mild</option><option value="1.2">Hot / humid</option></select></label>
 <button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcFuel()">Calculate Fueling</button>
-<div id="fuel-out" style="margin-top:18px;line-height:1.9"></div>
+<div id="fuel-out" style="margin-top:18px;line-height:1.9" aria-live="polite"></div>
 </div>
 </div>
 
 <div class="ed-acc-grid" style="grid-template-columns:1fr 1fr;margin-top:20px">
 <div class="ed-acc-card tool-card" data-category="run race" data-search="run race">
-<p class="tag">Race Predictor</p><h3 style="margin:12px 0">What could you run?</h3>
+<p class="tag">Race Predictor</p><h2 style="margin:12px 0;font-size:22px">What could you run?</h2>
 <label>Recent race<br><select id="rp-from" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"><option value="3.10686">5K</option><option value="6.21371">10K</option><option value="13.1094" selected>Half Marathon</option><option value="26.2188">Marathon</option></select></label>
 <label>Your time (h:mm:ss)<br><input id="rp-time" value="1:45:00" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcPredict()">Predict My Races</button>
-<div id="rp-out" style="margin-top:18px;line-height:1.9"></div>
+<div id="rp-out" aria-live="polite" style="margin-top:18px;line-height:1.9"></div>
 </div>
 <div class="ed-acc-card tool-card" data-category="triathlon splits" data-search="triathlon splits">
-<p class="tag">Triathlon Split Calculator</p><h3 style="margin:12px 0">Plan your 70.3 / IRONMAN</h3>
+<p class="tag">Triathlon Split Calculator</p><h2 style="margin:12px 0;font-size:22px">Plan your 70.3 / IRONMAN</h2>
 <label>Goal finish (h:mm)<br><input id="tri-goal" value="5:30" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <label>Distance<br><select id="tri-dist" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"><option value="70.3" selected>IRONMAN 70.3</option><option value="140.6">Full IRONMAN</option><option value="olympic">Olympic</option><option value="sprint">Sprint</option></select></label>
 <button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcTri()">Build My Splits</button>
-<div id="tri-out" style="margin-top:18px;line-height:1.9"></div>
+<div id="tri-out" style="margin-top:18px;line-height:1.9" aria-live="polite"></div>
 </div>
 <div class="ed-acc-card tool-card" data-category="fueling sweat hydration" data-search="fueling sweat hydration">
-<p class="tag">Sweat Rate Calculator</p><h3 style="margin:12px 0">Know your losses</h3>
+<p class="tag">Sweat Rate Calculator</p><h2 style="margin:12px 0;font-size:22px">Know your losses</h2>
 <label>Weight before (lb)<br><input id="sw-pre" type="number" value="170" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <label>Weight after (lb)<br><input id="sw-post" type="number" value="168" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <label>Fluid drank (oz) / Duration (hrs)<br><span style="display:flex;gap:10px"><input id="sw-drank" type="number" value="20" style="flex:1;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"><input id="sw-hrs" type="number" step="0.25" value="1" style="flex:1;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></span></label>
 <button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcSweat()">Calculate Sweat Rate</button>
-<div id="sw-out" style="margin-top:18px;line-height:1.9"></div>
+<div id="sw-out" aria-live="polite" style="margin-top:18px;line-height:1.9"></div>
 </div>
 <div class="ed-acc-card tool-card" data-category="health heart-rate zones" data-search="health heart-rate zones">
-<p class="tag">Heart-Rate Zones</p><h3 style="margin:12px 0">Train in the right zone</h3>
+<p class="tag">Heart-Rate Zones</p><h2 style="margin:12px 0;font-size:22px">Train in the right zone</h2>
 <label>Max heart rate (bpm)<br><input id="hr-max" type="number" value="190" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <label>Resting heart rate (bpm)<br><input id="hr-rest" type="number" value="50" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcHR()">Calculate Zones</button>
-<div id="hr-out" style="margin-top:18px;line-height:1.9"></div>
+<div id="hr-out" style="margin-top:18px;line-height:1.9" aria-live="polite"></div>
 </div>
 </div>
 <div class="ed-acc-note"><b>How to use these tools:</b> pace + zones set your training intensity, the predictor sets honest goals, splits turn a goal into a race plan, and sweat rate + fueling keep you from falling apart late. Together they are the Fear 2 Finish system in miniature.</div>
@@ -234,6 +234,6 @@ pills.forEach(function(p){p.addEventListener('click',function(){pills.forEach(fu
     });
   }
 </script>
-<script src="site.js" defer></script>
+<script src="site.js?v=47" defer></script>
 </body>
 </html>

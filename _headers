@@ -3,9 +3,28 @@
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+/*.jpg
+  Cache-Control: public, max-age=604800
+
+/*.png
+  Cache-Control: public, max-age=604800
+
+/*.svg
+  Cache-Control: public, max-age=604800
 
 /images/*
   Cache-Control: public, max-age=604800
 
 /styles.css
+  Cache-Control: public, max-age=3600
+
+/editorial.css
+  Cache-Control: public, max-age=3600
+
+/site.js
+  Cache-Control: public, max-age=3600
+
+/testimonials-data.js
   Cache-Control: public, max-age=3600
