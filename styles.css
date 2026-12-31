@@ -984,3 +984,9 @@ nav a,.btn,.ed-btn,.ed-acc-btn,summary{min-height:44px}
  .nav-menu{position:static;transform:none;display:block;background:transparent;border:0;box-shadow:none;padding:2px 0 8px 18px;min-width:0}
  .nav-menu a{padding:9px 0;font-size:12px;opacity:.85}
 }
+
+/* Flat nav v43 */
+nav{gap:16px;flex-wrap:nowrap}
+nav a{font-size:10.5px;letter-spacing:1.1px;white-space:nowrap}
+@media(max-width:1100px){nav{gap:11px}nav a{font-size:10px}}
+@media(max-width:900px){nav a{font-size:13px}}
