@@ -1063,3 +1063,12 @@ body:has(.sub-nav) .ed-hero{margin-top:0!important}
 .results-table td{padding:15px 16px;border-top:1px solid #EEF2F7;font-weight:700}
 .results-table tr:hover td{background:#F0FDFA}
 .table-wrap{overflow-x:auto;max-width:920px;margin:28px auto}
+
+/* Race count colorful */
+.race-count{max-width:980px;margin:0 auto;text-align:center}
+.race-count-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:14px;margin:30px auto}
+.race-count-card{border-radius:22px;padding:24px 10px 18px;color:#fff;box-shadow:0 18px 40px rgba(10,10,10,.16);transition:transform .18s ease}
+.race-count-card:hover{transform:translateY(-4px)}
+.race-count-card .num{font-family:'Orbitron',Arial,sans-serif;font-size:42px;font-weight:900;line-height:1}
+.race-count-card .dist{margin-top:10px;font-weight:900;text-transform:uppercase;letter-spacing:1.6px;font-size:12px;opacity:.92}
+.rc1{background:linear-gradient(150deg,#0F766E,#2DD4BF)}.rc2{background:linear-gradient(150deg,#1E3A5F,#38BDF8)}.rc3{background:linear-gradient(150deg,#4338CA,#818CF8)}.rc4{background:linear-gradient(150deg,#BE185D,#FB7185)}.rc5{background:linear-gradient(150deg,#B45309,#FBBF24)}.rc6{background:linear-gradient(150deg,#065F46,#34D399)}.rc7{background:linear-gradient(150deg,#111827,#1E3A5F)}
