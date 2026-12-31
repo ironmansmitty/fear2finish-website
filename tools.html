@@ -60,14 +60,28 @@
 </header>
 
 <main id="main" class="ed">
-<section class="ed-wrap ed-hero" style="background:linear-gradient(135deg,#0A0A0A 0%,#1E3A5F 55%,#0F766E 100%);color:#fff;border-radius:0 0 36px 36px;padding:70px 40px 60px;margin-top:74px">
+<section class="ed-wrap ed-hero" style="background:linear-gradient(135deg,#EEF6FF 0%,#E0F7F3 55%,#FFF7E6 100%);color:#0A0A0A;border-radius:0 0 36px 36px;padding:70px 40px 60px;margin-top:74px">
 <p class="ed-kicker">Free Tools</p>
 <h1>Train smarter.<br>Fuel right.</h1>
-<p class="ed-sub" style="color:rgba(255,255,255,.85)">Six free calculators Coach Smitty uses with his own athletes — pace, fueling, race prediction, triathlon splits, sweat rate, and heart-rate zones. No email required, just answers.</p>
+<p class="ed-sub" style="color:#334155">Six free calculators Coach Smitty uses with his own athletes — pace, fueling, race prediction, triathlon splits, sweat rate, and heart-rate zones. No email required, just answers.</p>
+</section>
+
+<section class="ed-wrap" style="padding-top:34px">
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+<input id="tool-search" type="search" placeholder="Search tools… pace, fuel, sweat, zones" aria-label="Search tools" style="flex:1;min-width:240px;padding:16px 20px;border-radius:999px;border:2px solid #dbe7f3;font-size:16px">
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px" role="group" aria-label="Filter tools">
+<button class="ed-pill tool-pill is-active" data-filter="all">All Tools</button>
+<button class="ed-pill tool-pill" data-filter="run">Run</button>
+<button class="ed-pill tool-pill" data-filter="triathlon">Triathlon</button>
+<button class="ed-pill tool-pill" data-filter="fueling">Fueling</button>
+<button class="ed-pill tool-pill" data-filter="health">Health</button>
+</div>
+<p id="tool-empty" hidden style="margin-top:20px;color:#64748b">No tools match — try “pace” or “fuel”.</p>
 </section>
 <section class="ed-wrap" style="padding-bottom:30px">
 <div class="ed-acc-grid" style="grid-template-columns:1fr 1fr">
-<div class="ed-acc-card">
+<div class="ed-acc-card tool-card" data-category="run pace" data-search="run pace">
 <p class="tag">Pace Calculator</p>
 <h3 style="margin:12px 0">Your training paces</h3>
 <label>Race distance<br><select id="pace-dist" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px">
@@ -76,7 +90,7 @@
 <button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcPace()">Calculate Paces</button>
 <div id="pace-out" style="margin-top:18px;line-height:1.9"></div>
 </div>
-<div class="ed-acc-card">
+<div class="ed-acc-card tool-card" data-category="fueling nutrition" data-search="fueling nutrition">
 <p class="tag">Fuel Calculator</p>
 <h3 style="margin:12px 0">Your race fueling</h3>
 <label>Body weight (lb)<br><input id="fuel-wt" type="number" value="165" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
@@ -89,21 +103,21 @@
 </div>
 
 <div class="ed-acc-grid" style="grid-template-columns:1fr 1fr;margin-top:20px">
-<div class="ed-acc-card" id="race-predictor">
+<div class="ed-acc-card tool-card" data-category="run race" data-search="run race">
 <p class="tag">Race Predictor</p><h3 style="margin:12px 0">What could you run?</h3>
 <label>Recent race<br><select id="rp-from" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"><option value="3.10686">5K</option><option value="6.21371">10K</option><option value="13.1094" selected>Half Marathon</option><option value="26.2188">Marathon</option></select></label>
 <label>Your time (h:mm:ss)<br><input id="rp-time" value="1:45:00" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcPredict()">Predict My Races</button>
 <div id="rp-out" style="margin-top:18px;line-height:1.9"></div>
 </div>
-<div class="ed-acc-card" id="tri-splits">
+<div class="ed-acc-card tool-card" data-category="triathlon splits" data-search="triathlon splits">
 <p class="tag">Triathlon Split Calculator</p><h3 style="margin:12px 0">Plan your 70.3 / IRONMAN</h3>
 <label>Goal finish (h:mm)<br><input id="tri-goal" value="5:30" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <label>Distance<br><select id="tri-dist" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"><option value="70.3" selected>IRONMAN 70.3</option><option value="140.6">Full IRONMAN</option><option value="olympic">Olympic</option><option value="sprint">Sprint</option></select></label>
 <button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcTri()">Build My Splits</button>
 <div id="tri-out" style="margin-top:18px;line-height:1.9"></div>
 </div>
-<div class="ed-acc-card" id="sweat-rate">
+<div class="ed-acc-card tool-card" data-category="fueling sweat hydration" data-search="fueling sweat hydration">
 <p class="tag">Sweat Rate Calculator</p><h3 style="margin:12px 0">Know your losses</h3>
 <label>Weight before (lb)<br><input id="sw-pre" type="number" value="170" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <label>Weight after (lb)<br><input id="sw-post" type="number" value="168" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
@@ -111,7 +125,7 @@
 <button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcSweat()">Calculate Sweat Rate</button>
 <div id="sw-out" style="margin-top:18px;line-height:1.9"></div>
 </div>
-<div class="ed-acc-card" id="hr-zones">
+<div class="ed-acc-card tool-card" data-category="health heart-rate zones" data-search="health heart-rate zones">
 <p class="tag">Heart-Rate Zones</p><h3 style="margin:12px 0">Train in the right zone</h3>
 <label>Max heart rate (bpm)<br><input id="hr-max" type="number" value="190" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
 <label>Resting heart rate (bpm)<br><input id="hr-rest" type="number" value="50" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
@@ -172,6 +186,13 @@ document.getElementById('hr-out').innerHTML=zones.map(function(z){return "<b>"+z
 if(typeof gtag==='function')gtag('event','hr_zones',{event_category:'Tools'});}
 calcPredict();calcTri();calcSweat();calcHR();
 
+</script>
+
+<script>
+(function(){var q=document.getElementById('tool-search'),cards=[].slice.call(document.querySelectorAll('.tool-card')),pills=[].slice.call(document.querySelectorAll('.tool-pill')),empty=document.getElementById('tool-empty'),filter='all';
+function apply(){var query=(q.value||'').toLowerCase(),shown=0;cards.forEach(function(c){var ok=(filter==='all'||c.dataset.category.indexOf(filter)!==-1)&&(!query||(c.dataset.search+' '+c.textContent).toLowerCase().indexOf(query)!==-1);c.style.display=ok?'':'none';if(ok)shown++});empty.hidden=shown>0}
+q.addEventListener('input',apply);
+pills.forEach(function(p){p.addEventListener('click',function(){pills.forEach(function(x){x.classList.remove('is-active')});p.classList.add('is-active');filter=p.dataset.filter;apply()})});})();
 </script>
 </main>
 
