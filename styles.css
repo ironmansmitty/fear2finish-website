@@ -899,3 +899,13 @@ img{max-width:100%;height:auto}
   .signup-form button{width:100%}
   .buttons .btn,.buttons a{width:100%;text-align:center}
 }
+
+/* Coach photo mobile sizing */
+@media(max-width:900px){
+  .coach-photo{max-width:420px;margin:0 auto}
+  .coach-photo img{width:100%;height:auto;max-height:520px;object-fit:cover;object-position:top center;border-radius:18px}
+}
+@media(max-width:480px){
+  .coach-photo{max-width:340px}
+  .coach-photo img{max-height:430px}
+}
