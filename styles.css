@@ -1048,3 +1048,9 @@ body:has(.sub-nav) .ed-hero{margin-top:0!important}
 .count-box.live{background:linear-gradient(160deg,#0F766E,#2DD4BF);color:#04211D}
 .count-box.live small{color:#065F56}
 @media(max-width:640px){.count-box{min-width:72px;padding:14px 8px 10px}.count-box span{font-size:30px}}
+
+/* Countdown horizontal + Orbitron */
+.countdown-grid{flex-wrap:nowrap;gap:12px;max-width:760px}
+.count-box{flex:1 1 0;min-width:0}
+.count-box span{font-family:'Orbitron',Arial,sans-serif;font-weight:900;letter-spacing:2px}
+@media(max-width:640px){.countdown-grid{gap:8px}.count-box{border-radius:14px}.count-box span{font-size:24px;letter-spacing:1px}.count-box small{font-size:9px;letter-spacing:1.4px}}
