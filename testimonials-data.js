@@ -7,8 +7,7 @@
      result: "Finished strong" }, */
 
 window.F2F_TESTIMONIALS = [
-  // Approved testimonials go here. Intentionally empty at launch —
-  // no invented quotes, ever.
+  {"name": "Devin", "location": "Austin, TX", "service": "Performance", "race": "Marathon", "rating": 5, "headline": "I stopped guessing my training and finally conquered 26.2 miles", "quote": "When I signed up for my first marathon, I had no real plan beyond just trying to run harder every week. Honestly, the distance scared me\u2014I was worried about burning out during peak training, picking up an injury, or blowing up at mile 20 because I didn't know how to pace myself. Working with Coach Smitty completely changed the game. Having a structured plan with built-in recovery and real accountability took all the doubt out of my prep. By the time race morning rolled around, I trusted the work I had put in. Breaking 4 hours and crossing that finish line was easily one of the best moments of my life.", "result": "Finished my first Marathon (3:54:18)"}
 ];
 
 (function renderTestimonials() {
