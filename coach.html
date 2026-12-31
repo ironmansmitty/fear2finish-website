@@ -64,7 +64,7 @@
 
 <section class="coach-layout white">
   <div class="coach-photo">
-    <img src="coach-anthony-smith-800.jpg" srcset="coach-anthony-smith-480.jpg 480w, coach-anthony-smith-800.jpg 800w, coach-anthony-smith.jpg 1254w" sizes="(max-width: 900px) 100vw, 560px" width="800" height="800" alt="Anthony Smith, founder and endurance coach of Fear 2 Finish Endurance" loading="lazy" decoding="async">
+    <img src="coach-why-i-coach.jpg" width="900" height="1125" alt="Coach Smitty racing in his GRIT singlet" loading="lazy" decoding="async">
   </div>
   <div class="coach-copy">
     <p class="eyebrow dark-blue">Every finish starts with fear.</p>
@@ -93,13 +93,19 @@
     <p class="ed-kicker">Race Gallery</p>
     <h2>Swim. Bike. Run. Finish.</h2>
     <p class="ed-sub">IRONMAN Lake Placid 2025 and IRONMAN Jacksonville 2026 — the road behind Fear 2 Finish.</p>
-    <div class="ed-gallery">
-      <figure><img src="race-lake-placid-swim.jpg" alt="Coach Smitty exiting the swim at IRONMAN Lake Placid" loading="lazy"><figcaption>Swim — Lake Placid</figcaption></figure>
-      <figure><img src="race-lake-placid-bike.jpg" alt="Coach Smitty on the bike at IRONMAN Lake Placid" loading="lazy"><figcaption>Bike — Lake Placid</figcaption></figure>
-      <figure><img src="race-lake-placid-run.jpg" alt="Coach Smitty running at IRONMAN Lake Placid" loading="lazy"><figcaption>Run — Lake Placid</figcaption></figure>
-      <figure class="wide"><img src="race-lake-placid-finish.jpg" alt="Coach Smitty at the IRONMAN Lake Placid finish" loading="lazy"><figcaption>The Finish — Lake Placid 2025</figcaption></figure>
-      <figure><img src="race-lake-placid-medal.jpg" alt="Coach Smitty with his IRONMAN Lake Placid finisher medal" loading="lazy"><figcaption>Finisher — 14:53:21</figcaption></figure>
-      <figure><img src="race-jacksonville-finish.jpg" alt="Coach Smitty crossing the IRONMAN Jacksonville finish line" loading="lazy"><figcaption>Jacksonville 2026 — 14:16:44</figcaption></figure>
+    <div class="ed-strip-wrap">
+      <div class="ed-strip" id="raceStrip" aria-label="Race photo gallery">
+        <figure><img src="race-lake-placid-swim.jpg" alt="Coach Smitty exiting the swim at IRONMAN Lake Placid" loading="lazy"><figcaption>Swim — Lake Placid</figcaption></figure>
+        <figure><img src="race-lake-placid-bike.jpg" alt="Coach Smitty on the bike at IRONMAN Lake Placid" loading="lazy"><figcaption>Bike — Lake Placid</figcaption></figure>
+        <figure><img src="race-lake-placid-run.jpg" alt="Coach Smitty running at IRONMAN Lake Placid" loading="lazy"><figcaption>Run — Lake Placid</figcaption></figure>
+        <figure><img src="race-lake-placid-finish.jpg" alt="Coach Smitty at the IRONMAN Lake Placid finish" loading="lazy"><figcaption>The Finish — 2025</figcaption></figure>
+        <figure><img src="race-lake-placid-medal.jpg" alt="Coach Smitty with his IRONMAN Lake Placid finisher medal" loading="lazy"><figcaption>Finisher — 14:53:21</figcaption></figure>
+        <figure><img src="race-jacksonville-finish.jpg" alt="Coach Smitty crossing the IRONMAN Jacksonville finish line" loading="lazy"><figcaption>Jacksonville — 14:16:44</figcaption></figure>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <span class="ed-strip-hint">Swipe / scroll →</span>
+        <div class="ed-strip-nav"><button type="button" aria-label="Previous photos" onclick="document.getElementById('raceStrip').scrollBy({left:-340,behavior:'smooth'})">←</button><button type="button" aria-label="Next photos" onclick="document.getElementById('raceStrip').scrollBy({left:340,behavior:'smooth'})">→</button></div>
+      </div>
     </div>
   </div>
 </section>
