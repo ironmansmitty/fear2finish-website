@@ -255,3 +255,8 @@
 .ed-card:focus-visible,.ed-session:focus-visible{outline:3px solid #2DD4BF;outline-offset:3px}
 @media(hover:none){.ed-btn:active,.ed-acc-btn:active,.ed-session:active{transform:scale(.985)}}
 @media(prefers-reduced-motion:reduce){.ed-card:hover,.ed-session:hover,.ed-btn:hover{transform:none}}
+
+/* Per-day price badge */
+.per-day{display:inline-block;margin-top:8px;background:rgba(45,212,191,.16);color:#0F766E;border:1px solid rgba(45,212,191,.55);padding:6px 14px;border-radius:999px;font-weight:900;font-size:14px;letter-spacing:.4px}
+.ed-acc-card.featured .per-day,.price-card.featured .per-day{background:rgba(45,212,191,.22);color:#2DD4BF}
+.amt .per-day{display:block;margin-top:6px;font-size:12px;padding:4px 10px}
