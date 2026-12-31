@@ -167,7 +167,12 @@
 
 <section class="section">
   <p class="eyebrow">Project Sub 3 · One City Marathon</p>
-  <h2 id="countdown">Loading countdown…</h2>
+  <div class="countdown-grid" role="timer" aria-label="Countdown to One City Marathon, March 7 2027 at 7 AM">
+    <div class="count-box"><span id="cd-days">--</span><small>Days</small></div>
+    <div class="count-box"><span id="cd-hours">--</span><small>Hours</small></div>
+    <div class="count-box"><span id="cd-mins">--</span><small>Minutes</small></div>
+    <div class="count-box live"><span id="cd-secs">--</span><small>Seconds</small></div>
+  </div>
   <p class="section-intro">Coach Smitty races the One City Marathon on March 7, 2027, chasing sub-3. Follow the build — then start yours.</p>
   <div class="sub3-card">
     <div class="sub3-player" id="sub3-player">
@@ -192,7 +197,7 @@
   </div>
 </section>
 <script>
-(function(){var target=new Date('2027-03-07T07:00:00-05:00');function tick(){var diff=target-new Date();var el=document.getElementById('countdown');if(!el)return;if(diff<=0){el.textContent='Race day.';return}var d=Math.floor(diff/864e5),h=Math.floor(diff/36e5)%24,m=Math.floor(diff/6e4)%60;el.textContent=d+' days · '+h+' hrs · '+m+' min';}tick();setInterval(tick,60000);})();
+(function(){var target=new Date('2027-03-07T07:00:00-05:00');function pad(n){return (n<10?'0':'')+n}function tick(){var diff=target-new Date();if(diff<=0)diff=0;var d=Math.floor(diff/864e5),h=Math.floor(diff/36e5)%24,m=Math.floor(diff/6e4)%60,s=Math.floor(diff/1e3)%60;var set=function(id,v){var e=document.getElementById(id);if(e)e.textContent=v};set('cd-days',d);set('cd-hours',pad(h));set('cd-mins',pad(m));set('cd-secs',pad(s));}tick();setInterval(tick,1000);})();
 </script>
 
 <section class="section" style="background:#0A0A0A">
