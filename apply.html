@@ -132,6 +132,8 @@
           <option>Cycling</option>
           <option>General endurance fitness</option>
           <option>Mindset and accountability</option>
+          <option>Accountability Partner (daily check-ins / in-person)</option>
+          <option>Long-session training partner</option>
           <option>Not sure yet</option>
         </select>
       </label>
@@ -223,18 +225,24 @@
         Which service are you most interested in? *
         <select name="coaching-interest" required>
           <option value="">Select one</option>
+          <optgroup label="Coaching Packages">
           <option>Starting Line - $79/month</option>
           <option>Foundation Coaching - $149/month</option>
           <option>Performance Coaching - $249/month</option>
           <option>Elite Transformation Coaching - $349/month</option>
-          <option>30-Minute Consultation - $40</option>
-          <option>Beginner Triathlon Setup Session - $75</option>
-          <option>Race Strategy Consultation - $99</option>
+          </optgroup>
+          <optgroup label="Accountability Partner">
           <option>Accountability Partner: Check-In - $149/month</option>
           <option>Accountability Partner: Daily - $299/month</option>
           <option>Accountability Partner: Show Up - $499/month</option>
           <option>Long-Session Partner - from $99</option>
           <option>Custom accountability + coaching quote</option>
+          </optgroup>
+          <optgroup label="One-Time Sessions">
+          <option>30-Minute Consultation - $40</option>
+          <option>Beginner Triathlon Setup Session - $75</option>
+          <option>Race Strategy Consultation - $99</option>
+          </optgroup>
           <option>Not sure yet</option>
         </select>
       </label>
@@ -317,5 +325,10 @@
   }
 </script>
 <script src="site.js" defer></script>
+<script id="service-preselect">
+(function(){var s=new URLSearchParams(location.search).get('service');if(!s)return;
+var sel=document.querySelector('select[name="coaching-interest"]');if(!sel)return;
+for(var i=0;i<sel.options.length;i++){if(sel.options[i].text.toLowerCase().indexOf(s.toLowerCase())!==-1){sel.selectedIndex=i;break;}}})();
+</script>
 </body>
 </html>
