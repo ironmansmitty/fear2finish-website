@@ -34,13 +34,23 @@ window.F2F_TESTIMONIALS = [
       '★'.repeat(n) + '☆'.repeat(5 - n) + '</p>' : '';
   }
 
+  var sum=document.getElementById('rating-summary');
+  if(sum && items.length){
+    var avg=items.reduce(function(a,t){return a+(parseInt(t.rating,10)||0)},0)/items.length;
+    var rows=[5,4,3,2,1].map(function(n){
+      var c=items.filter(function(t){return parseInt(t.rating,10)===n}).length;
+      var pct=Math.round(c/items.length*100);
+      return '<div class="rating-row"><span>'+n+' star</span><div class="rating-track"><div class="rating-fill" style="width:'+pct+'%"></div></div><span>'+c+'</span></div>';
+    }).join('');
+    sum.innerHTML='<div class="rating-summary"><div class="rating-big"><div class="num">'+avg.toFixed(1)+'</div><div class="stars">'+'★'.repeat(Math.round(avg))+'</div><div class="count">'+items.length+' verified review'+(items.length===1?'':'s')+'</div></div><div class="rating-bars">'+rows+'</div></div>';
+  }
   grid.innerHTML = items.map(function (t) {
     var meta = [t.service, t.race, t.location].filter(Boolean).map(esc).join(' · ');
     return '<article class="ed-story">' +
       stars(t.rating) +
       (t.headline ? '<h3>' + esc(t.headline) + '</h3>' : '') +
       '<blockquote>“' + esc(t.quote) + '”</blockquote>' +
-      (t.result ? '<p class="meta">' + esc(t.result) + '</p>' : '') +
+      (t.result ? '<p class="result-badge">' + esc(t.result) + '</p>' : '') +
       '<p class="who">' + esc(t.name) + '</p>' +
       (meta ? '<p class="meta">' + meta + '</p>' : '') +
       '</article>';
