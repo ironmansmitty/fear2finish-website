@@ -245,3 +245,13 @@
 .ed-acc-card.featured .ed-acc-btn{background:#7FA6D8;color:#0A0A0A}
 .ed-acc-note{margin-top:26px;background:#fff;border-left:5px solid #1E3A5F;border-radius:14px;padding:22px 26px;line-height:1.75;color:#333;text-align:left}
 @media(max-width:900px){.ed-acc-grid{grid-template-columns:1fr}}
+
+/* Accessibility hover/focus v41 */
+.ed-btn:hover,.ed-acc-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(30,58,95,.32);filter:brightness(1.1)}
+.ed-acc-card.featured .ed-acc-btn:hover{background:#2DD4BF;color:#0A0A0A}
+.ed-session:hover{border-color:#1E3A5F}
+.ed-session.is-selected{border-color:#1E3A5F;box-shadow:0 0 0 3px rgba(45,212,191,.4)}
+.ed-pill:hover,.ed-pill.is-active{background:#111;color:#fff}
+.ed-card:focus-visible,.ed-session:focus-visible{outline:3px solid #2DD4BF;outline-offset:3px}
+@media(hover:none){.ed-btn:active,.ed-acc-btn:active,.ed-session:active{transform:scale(.985)}}
+@media(prefers-reduced-motion:reduce){.ed-card:hover,.ed-session:hover,.ed-btn:hover{transform:none}}
