@@ -1058,3 +1058,8 @@ body:has(.sub-nav) .ed-hero{margin-top:0!important}
 /* Nav Apply flush plain */
 #main-nav .nav-cta{background:none!important;box-shadow:none!important;border-radius:0;padding:0!important;height:auto;min-height:44px;color:#2DD4BF!important}
 #main-nav .nav-cta:hover{transform:none;filter:none;color:#fff!important;text-decoration:underline;text-underline-offset:5px}
+.results-table{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 16px 40px rgba(10,10,10,.08)}
+.results-table th{background:#1E3A5F;color:#fff;text-align:left;padding:16px}
+.results-table td{padding:15px 16px;border-top:1px solid #EEF2F7;font-weight:700}
+.results-table tr:hover td{background:#F0FDFA}
+.table-wrap{overflow-x:auto;max-width:920px;margin:28px auto}
