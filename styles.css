@@ -961,3 +961,11 @@ nav a,.btn,.ed-btn,.ed-acc-btn,summary{min-height:44px}
   *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
   .btn:hover,.price-card:hover,.ed-acc-card:hover,.ed-card:hover{transform:none}
 }
+
+/* Nav dropdown */
+.nav-dropdown{position:relative;display:inline-block}
+.nav-menu{display:none;position:absolute;top:100%;left:0;background:#111;border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:8px;min-width:180px;z-index:200;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.nav-menu a{display:block;padding:11px 14px;border-radius:8px;color:#fff!important;white-space:nowrap}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:#1E3A5F;color:#2DD4BF!important;text-decoration:none}
+.nav-dropdown:hover .nav-menu,.nav-dropdown:focus-within .nav-menu{display:block}
+@media(max-width:900px){.nav-dropdown{display:block}.nav-menu{position:static;display:block;background:transparent;border:0;box-shadow:none;padding:0 0 0 18px}}

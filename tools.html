@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Free Pace + Fuel Calculators | Fear 2 Finish Endurance</title>
+  <title>Free Triathlon + Running Calculators | Fear 2 Finish Endurance</title>
   <meta name="description" content="Free training pace calculator and race fuel calculator from Coach Smitty — carbs, sodium, and fluid per hour based on real sweat-test data." />
   <link rel="canonical" href="https://fear2finishendurance.com/tools" />
   <meta property="og:type" content="website" />
@@ -36,6 +36,7 @@
     }
   </script>
   
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Fear 2 Finish Free Calculators","applicationCategory":"HealthApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@type":"ProfessionalService","name":"Fear 2 Finish Endurance"}}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -51,7 +52,7 @@
     <a href="accountability.html">Accountability</a>
     <a href="coach.html">Meet Your Coach</a>
     <a href="testimonials.html">Testimonials</a>
-    <a href="resources.html">Resources</a>
+    <span class="nav-dropdown"><a href="resources.html" aria-haspopup="true">Resources ▾</a><span class="nav-menu"><a href="resources.html">Articles</a><a href="tools.html">Free Tools</a></span></span>
     <a href="apply.html" class="nav-cta">Apply</a>
   </nav>
 </header>
@@ -60,7 +61,7 @@
 <section class="ed-wrap ed-hero">
 <p class="ed-kicker">Free Tools</p>
 <h1>Train smarter.<br>Fuel right.</h1>
-<p class="ed-sub">Two calculators Coach Smitty uses with his own athletes. No email required — just answers.</p>
+<p class="ed-sub">Six free calculators Coach Smitty uses with his own athletes — pace, fueling, race prediction, triathlon splits, sweat rate, and heart-rate zones. No email required, just answers.</p>
 </section>
 <section class="ed-wrap" style="padding-bottom:30px">
 <div class="ed-acc-grid" style="grid-template-columns:1fr 1fr">
@@ -84,6 +85,39 @@
 <div id="fuel-out" style="margin-top:18px;line-height:1.9"></div>
 </div>
 </div>
+
+<div class="ed-acc-grid" style="grid-template-columns:1fr 1fr;margin-top:20px">
+<div class="ed-acc-card" id="race-predictor">
+<p class="tag">Race Predictor</p><h3 style="margin:12px 0">What could you run?</h3>
+<label>Recent race<br><select id="rp-from" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"><option value="3.10686">5K</option><option value="6.21371">10K</option><option value="13.1094" selected>Half Marathon</option><option value="26.2188">Marathon</option></select></label>
+<label>Your time (h:mm:ss)<br><input id="rp-time" value="1:45:00" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
+<button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcPredict()">Predict My Races</button>
+<div id="rp-out" style="margin-top:18px;line-height:1.9"></div>
+</div>
+<div class="ed-acc-card" id="tri-splits">
+<p class="tag">Triathlon Split Calculator</p><h3 style="margin:12px 0">Plan your 70.3 / IRONMAN</h3>
+<label>Goal finish (h:mm)<br><input id="tri-goal" value="5:30" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
+<label>Distance<br><select id="tri-dist" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"><option value="70.3" selected>IRONMAN 70.3</option><option value="140.6">Full IRONMAN</option><option value="olympic">Olympic</option><option value="sprint">Sprint</option></select></label>
+<button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcTri()">Build My Splits</button>
+<div id="tri-out" style="margin-top:18px;line-height:1.9"></div>
+</div>
+<div class="ed-acc-card" id="sweat-rate">
+<p class="tag">Sweat Rate Calculator</p><h3 style="margin:12px 0">Know your losses</h3>
+<label>Weight before (lb)<br><input id="sw-pre" type="number" value="170" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
+<label>Weight after (lb)<br><input id="sw-post" type="number" value="168" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
+<label>Fluid drank (oz) / Duration (hrs)<br><span style="display:flex;gap:10px"><input id="sw-drank" type="number" value="20" style="flex:1;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"><input id="sw-hrs" type="number" step="0.25" value="1" style="flex:1;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></span></label>
+<button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcSweat()">Calculate Sweat Rate</button>
+<div id="sw-out" style="margin-top:18px;line-height:1.9"></div>
+</div>
+<div class="ed-acc-card" id="hr-zones">
+<p class="tag">Heart-Rate Zones</p><h3 style="margin:12px 0">Train in the right zone</h3>
+<label>Max heart rate (bpm)<br><input id="hr-max" type="number" value="190" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
+<label>Resting heart rate (bpm)<br><input id="hr-rest" type="number" value="50" style="width:100%;padding:14px;margin:8px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:16px"></label>
+<button class="ed-acc-btn" style="border:0;width:100%;cursor:pointer" onclick="calcHR()">Calculate Zones</button>
+<div id="hr-out" style="margin-top:18px;line-height:1.9"></div>
+</div>
+</div>
+<div class="ed-acc-note"><b>How to use these tools:</b> pace + zones set your training intensity, the predictor sets honest goals, splits turn a goal into a race plan, and sweat rate + fueling keep you from falling apart late. Together they are the Fear 2 Finish system in miniature.</div>
 <div class="ed-acc-note"><b>Want these dialed in for you personally?</b> Sweat rate, gut training, and race-day execution are part of every <a href="coaching.html" style="color:#1E3A5F;font-weight:900">coaching package</a> — or start with <a href="accountability.html" style="color:#1E3A5F;font-weight:900">Accountability Partner</a> if consistency is the real battle.</div>
 <p style="color:#888;font-size:13px;margin-top:16px">Estimates for healthy adults. Not medical advice — consult your physician before starting a training or nutrition program.</p>
 </section>
@@ -111,10 +145,31 @@ function calcFuel(){
  "<b>Fluid:</b> ~"+fluid+" oz/hour ("+Math.round(fluid*hrs)+" oz total)<br>"+
  "<b>Sodium:</b> ~"+sodium+" mg/hour<br>"+
  "<b>Gels:</b> about "+Math.ceil(carbs*hrs/25)+" gels (25 g each)<br>"+
- "<span style='color:#666'>Start fueling in the first 20 minutes. Practice this in training — never debut it on race day.</span>";
+ "<span style='color:#666'>General guide only — a sweat test gives a far better indicator, because everyone sweats at a different rate. Start fueling in the first 20 minutes. Practice this in training — never debut it on race day.</span>";
  if(typeof gtag==='function')gtag('event','fuel_calculator',{event_category:'Tools'});
 }
 calcPace();calcFuel();
+function parseTime(v){var p=v.split(':').map(Number);return p.length===3?p[0]*3600+p[1]*60+p[2]:p[0]*3600+(p[1]||0)*60}
+function fmtTime(s){var h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=Math.round(s%60);return (h?h+":":"")+(m<10&&h?"0":"")+m+":"+(x<10?"0":"")+x}
+function calcPredict(){var d1=parseFloat(document.getElementById('rp-from').value);var t1=parseTime(document.getElementById('rp-time').value);
+var races=[["5K",3.10686],["10K",6.21371],["Half Marathon",13.1094],["Marathon",26.2188]];
+document.getElementById('rp-out').innerHTML=races.map(function(r){var t=t1*Math.pow(r[1]/d1,1.06);return "<b>"+r[0]+":</b> "+fmtTime(t)+" ("+fmtPace(t/r[1])+"/mi)"}).join("<br>")+"<br><span style='color:#666'>Riegel formula. Longer races assume you train for the distance.</span>";
+if(typeof gtag==='function')gtag('event','race_predictor',{event_category:'Tools'});}
+function calcTri(){var goal=parseTime(document.getElementById('tri-goal').value);var dist=document.getElementById('tri-dist').value;
+var splits={"70.3":[.14,.52,.315],"140.6":[.11,.52,.35],"olympic":[.18,.52,.28],"sprint":[.18,.50,.30]}[dist];
+var names=["Swim","Bike","Run"];var trans=goal*(1-splits[0]-splits[1]-splits[2]);
+document.getElementById('tri-out').innerHTML=names.map(function(n,i){return "<b>"+n+":</b> "+fmtTime(goal*splits[i])}).join("<br>")+"<br><b>Transitions (T1+T2):</b> "+fmtTime(trans)+"<br><span style='color:#666'>Balanced-athlete split. Your strengths should shift these.</span>";
+if(typeof gtag==='function')gtag('event','tri_splits',{event_category:'Tools'});}
+function calcSweat(){var pre=+document.getElementById('sw-pre').value,post=+document.getElementById('sw-post').value,drank=+document.getElementById('sw-drank').value,hrs=+document.getElementById('sw-hrs').value||1;
+var lossOz=(pre-post)*16+drank;var rate=lossOz/hrs;
+document.getElementById('sw-out').innerHTML="<b>Sweat rate:</b> ~"+Math.round(rate)+" oz/hour<br><b>Drink target:</b> "+Math.round(rate*.8)+"–"+Math.round(rate)+" oz/hour<br><b>Sodium:</b> roughly "+Math.round(rate*22)+" mg/hour at typical sweat concentration<br><span style='color:#666'>Weigh before/after a hard hour in race-like conditions. A formal sweat test pinpoints your sodium too.</span>";
+if(typeof gtag==='function')gtag('event','sweat_rate',{event_category:'Tools'});}
+function calcHR(){var max=+document.getElementById('hr-max').value,rest=+document.getElementById('hr-rest').value;var hrr=max-rest;
+var zones=[["Zone 1 Recovery",.5,.6],["Zone 2 Endurance",.6,.7],["Zone 3 Tempo",.7,.8],["Zone 4 Threshold",.8,.9],["Zone 5 VO2 Max",.9,1]];
+document.getElementById('hr-out').innerHTML=zones.map(function(z){return "<b>"+z[0]+":</b> "+Math.round(rest+hrr*z[1])+"–"+Math.round(rest+hrr*z[2])+" bpm"}).join("<br>")+"<br><span style='color:#666'>Karvonen method. Most training belongs in Zone 2.</span>";
+if(typeof gtag==='function')gtag('event','hr_zones',{event_category:'Tools'});}
+calcPredict();calcTri();calcSweat();calcHR();
+
 </script>
 </main>
 
@@ -126,7 +181,7 @@ calcPace();calcFuel();
   <div class="footer-links">
     <a href="coaching.html">Coaching</a>
     <a href="testimonials.html">Testimonials</a>
-    <a href="resources.html">Resources</a>
+    <span class="nav-dropdown"><a href="resources.html" aria-haspopup="true">Resources ▾</a><span class="nav-menu"><a href="resources.html">Articles</a><a href="tools.html">Free Tools</a></span></span>
     <a href="vision.html">Vision</a>
     <a href="pillars.html">Pillars</a>
     <a href="apply.html">Apply</a>
