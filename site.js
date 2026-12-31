@@ -1,6 +1,6 @@
 /* Fear 2 Finish — site-wide: client popup + sticky mobile Apply bar.
    Popup rules (built to not be annoying):
-   - Shows after 25 seconds OR 55% scroll, whichever comes first
+   - Shows after 45 seconds OR 70% scroll, whichever comes first
    - Once per 14 days per visitor (localStorage), dismissing counts
    - Never on Apply, Thank You, or the testimonial share form
    - Esc / X / click outside / "Maybe later" all close it
@@ -67,10 +67,10 @@
   if (!skipPopup && !seenRecently()) {
     var fired = false;
     function fire() { if (!fired) { fired = true; showPopup(); } }
-    setTimeout(fire, 25000);
+    setTimeout(fire, 45000);
     window.addEventListener('scroll', function onScroll() {
       var max = document.documentElement.scrollHeight - innerHeight;
-      if (max > 0 && (scrollY / max) > 0.55) {
+      if (max > 0 && (scrollY / max) > 0.70) {
         window.removeEventListener('scroll', onScroll);
         fire();
       }
