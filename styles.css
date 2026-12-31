@@ -1001,3 +1001,12 @@ nav a{font-size:10.5px;letter-spacing:1.1px;white-space:nowrap}
 .yt-cta:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 20px 44px rgba(255,80,40,.55);filter:brightness(1.08)}
 .yt-cta:active{transform:scale(.98)}
 @media(prefers-reduced-motion:reduce){.yt-play,.yt-cta{transition:none}.yt-facade:hover .yt-play,.yt-cta:hover{transform:none}}
+
+/* Secondary Resources nav */
+.sub-nav{position:fixed;top:74px;left:0;right:0;z-index:99;display:flex;justify-content:center;gap:10px;padding:12px 5%;background:linear-gradient(90deg,#EEF6FF,#E0F7F3,#FFF7E6);border-bottom:1px solid #dbe7f3}
+.sub-nav a{color:#1E3A5F;text-decoration:none;text-transform:uppercase;font-size:11px;font-weight:900;letter-spacing:1.3px;padding:10px 18px;border-radius:999px;border:2px solid transparent;transition:all .16s ease;min-height:44px;display:inline-flex;align-items:center}
+.sub-nav a:hover{border-color:#1E3A5F;background:#fff;transform:translateY(-1px)}
+.sub-nav a.is-active{background:#1E3A5F;color:#fff;border-color:#1E3A5F}
+.sub-nav a:focus-visible{outline:3px solid #2DD4BF;outline-offset:2px}
+body:has(.sub-nav) main{padding-top:56px}
+@media(max-width:640px){.sub-nav{gap:6px;padding:10px 3%}.sub-nav a{padding:9px 12px;font-size:10px}}
