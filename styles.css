@@ -1072,3 +1072,14 @@ body:has(.sub-nav) .ed-hero{margin-top:0!important}
 .race-count-card .num{font-family:'Orbitron',Arial,sans-serif;font-size:42px;font-weight:900;line-height:1}
 .race-count-card .dist{margin-top:10px;font-weight:900;text-transform:uppercase;letter-spacing:1.6px;font-size:12px;opacity:.92}
 .rc1{background:linear-gradient(150deg,#0F766E,#2DD4BF)}.rc2{background:linear-gradient(150deg,#1E3A5F,#38BDF8)}.rc3{background:linear-gradient(150deg,#4338CA,#818CF8)}.rc4{background:linear-gradient(150deg,#BE185D,#FB7185)}.rc5{background:linear-gradient(150deg,#B45309,#FBBF24)}.rc6{background:linear-gradient(150deg,#065F46,#34D399)}.rc7{background:linear-gradient(150deg,#111827,#1E3A5F)}
+
+/* Race totals banner */
+.race-banner{max-width:1180px;margin:0 auto;background:linear-gradient(120deg,#0A0A0A,#1E3A5F 45%,#0F766E);border-radius:32px;padding:52px 34px 44px;text-align:center;color:#fff;box-shadow:0 32px 72px rgba(10,10,10,.3)}
+.race-banner .eyebrow{color:#2DD4BF}
+.race-banner h2{color:#fff;font-size:clamp(36px,5vw,58px);margin:10px 0 38px}
+.race-banner-row{display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;gap:0}
+.race-stat{flex:1 1 120px;padding:6px 14px;border-left:1px solid rgba(255,255,255,.18)}
+.race-stat:first-child{border-left:0}
+.race-stat .num{font-family:'Orbitron',Arial,sans-serif;font-size:clamp(44px,5vw,64px);font-weight:900;line-height:1;background:linear-gradient(180deg,#fff,#7FA6D8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.race-stat .dist{margin-top:14px;font-size:16px;font-weight:900;text-transform:uppercase;letter-spacing:2px;color:#E0F7F3}
+@media(max-width:760px){.race-stat{flex:1 1 30%;border-left:0;padding:18px 8px}.race-banner{padding:40px 18px 30px}}
