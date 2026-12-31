@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply | Fear 2 Finish Endurance</title>
+  <meta name="description" content="Apply for Fear 2 Finish Endurance coaching. Start your journey from fear to finish line." />
+  <link rel="canonical" href="https://fear2finishendurance.com/apply" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Fear 2 Finish Endurance" />
+  <meta property="og:title" content="Apply | Fear 2 Finish Endurance" />
+  <meta property="og:description" content="Apply for Fear 2 Finish Endurance coaching. Start your journey from fear to finish line." />
+  <meta property="og:url" content="https://fear2finishendurance.com/apply" />
+  <meta property="og:image" content="https://fear2finishendurance.com/images/coach-anthony-smith.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="editorial.css" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MYF50GP6S4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+
+    gtag('js', new Date());
+    gtag('config', 'G-MYF50GP6S4');
+
+    function trackCTA(buttonName) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'cta_click', {
+          event_category: 'CTA',
+          event_label: buttonName
+        });
+      }
+    }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="header">
+  <a class="logo" href="index.html" aria-label="Fear 2 Finish Home">
+    F<span>2</span>F
+    <i></i>
+  </a>
+  <button class="mobile-menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">Menu</button>
+  <nav id="main-nav" aria-label="Main navigation">
+    <a href="coaching.html">Coaching</a>
+    <a href="coach.html">Meet Your Coach</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="resources.html">Resources</a>
+    <a href="apply.html" class="nav-cta">Apply</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="page-hero">
+  <p class="eyebrow">Apply</p>
+  <h1>Start Your Journey.</h1>
+  <p class="lead">This application helps us understand your goals, fears, experience level, lifestyle, and how we can best support your journey.</p>
+</section>
+
+<section id="application-form" class="white content-section application-section">
+  <div class="application-intro">
+    <p class="eyebrow dark-blue">Fear Is The Starting Line</p>
+    <h2>Fear 2 Finish Coaching Application</h2>
+    <p>This form is designed to help us learn where you are, what you are chasing, and what kind of support you need. You do not need to have everything figured out. You just need to be willing to start.</p>
+  </div>
+
+  <form name="coaching-application" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field" class="application-form premium-form" onsubmit="gtag('event', 'form_submission', { event_category: 'Application Form', event_label: 'Coaching Application' });">
+    <input type="hidden" name="form-name" value="coaching-application">
+    <p class="hidden-field">
+      <label>Don’t fill this out if you’re human: <input name="bot-field"></label>
+    </p>
+
+    <fieldset>
+      <legend><span>01</span> Basic Information</legend>
+      <p class="fieldset-intro">Let’s start with the basics so we know how to contact you and understand where you are located.</p>
+
+      <label>
+        Full Name *
+        <input type="text" name="full-name" required>
+      </label>
+
+      <label>
+        Email Address *
+        <input type="email" name="email" required>
+      </label>
+
+      <label>
+        Phone Number
+        <input type="tel" name="phone">
+      </label>
+
+      <label>
+        Instagram Handle
+        <input type="text" name="instagram">
+      </label>
+
+      <label>
+        City / State
+        <input type="text" name="location">
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend><span>02</span> About You</legend>
+      <p class="fieldset-intro">This helps us understand your current experience level, training background, and the goal you are chasing.</p>
+
+      <label>
+        Which best describes you? *
+        <select name="athlete-level" required>
+          <option value="">Select one</option>
+          <option>Brand new athlete</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+          <option>Returning after a break</option>
+        </select>
+      </label>
+
+      <label>
+        What are you most interested in? *
+        <select name="primary-focus" required>
+          <option value="">Select one</option>
+          <option>Running</option>
+          <option>Triathlon</option>
+          <option>IRONMAN / 70.3</option>
+          <option>Cycling</option>
+          <option>General endurance fitness</option>
+          <option>Mindset and accountability</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+
+      <label>
+        Tell me about your current fitness/training routine.
+        <textarea name="current-training" rows="4"></textarea>
+      </label>
+
+      <label>
+        What is your biggest goal right now? *
+        <textarea name="primary-goal" rows="4" required></textarea>
+      </label>
+
+      <label>
+        Do you have a race or event coming up?
+        <input type="text" name="race-event" placeholder="Race name/date if applicable">
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend><span>03</span> Mindset, Fear & Motivation</legend>
+      <p class="fieldset-intro">Fear 2 Finish is built around transformation. These questions help us understand what support you need beyond the workouts.</p>
+
+      <label>
+        What feels hardest or most intimidating right now? *
+        <textarea name="biggest-struggle" rows="4" required></textarea>
+      </label>
+
+      <label>
+        What fear, doubt, or barrier are you hoping to overcome?
+        <textarea name="fear-barrier" rows="4"></textarea>
+      </label>
+
+      <label>
+        Why do you want coaching at this stage of your journey? *
+        <textarea name="why-coaching" rows="4" required></textarea>
+      </label>
+
+      <label>
+        What does “finish” mean to you right now?
+        <textarea name="what-finish-means" rows="4"></textarea>
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend><span>04</span> Health, Safety & Availability</legend>
+      <p class="fieldset-intro">Training needs to fit your real life. Please share any health, safety, or schedule details we should consider.</p>
+
+      <label>
+        Do you currently have any injuries, medical limitations, or health concerns I should know about? *
+        <textarea name="health-concerns" rows="4" required></textarea>
+      </label>
+
+      <label>
+        Have you been cleared by a medical professional to exercise if needed?
+        <select name="medical-clearance">
+          <option value="">Select one</option>
+          <option>Yes</option>
+          <option>No</option>
+          <option>Not applicable</option>
+          <option>I am not sure</option>
+        </select>
+      </label>
+
+      <label>
+        How many days per week can you realistically train? *
+        <select name="training-days" required>
+          <option value="">Select one</option>
+          <option>2-3 days</option>
+          <option>3-4 days</option>
+          <option>4-5 days</option>
+          <option>5-6 days</option>
+          <option>6+ days</option>
+        </select>
+      </label>
+
+      <label>
+        What are your biggest scheduling challenges?
+        <textarea name="schedule-challenges" rows="3"></textarea>
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend><span>05</span> Coaching Interest</legend>
+      <p class="fieldset-intro">Choose the service that feels closest to what you need. If you are unsure, select “Not sure yet.”</p>
+
+      <label>
+        Which service are you most interested in? *
+        <select name="coaching-interest" required>
+          <option value="">Select one</option>
+          <option>Starting Line - $49/month</option>
+          <option>Foundation Coaching - $99/month</option>
+          <option>Performance Coaching - $179/month</option>
+          <option>Elite Transformation Coaching - $249/month</option>
+          <option>30-Minute Consultation - $40</option>
+          <option>Beginner Triathlon Setup Session - $75</option>
+          <option>Race Strategy Consultation - $99</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+
+      <label>
+        How soon are you looking to start?
+        <select name="start-timeline">
+          <option value="">Select one</option>
+          <option>Immediately</option>
+          <option>Within 2 weeks</option>
+          <option>Within 30 days</option>
+          <option>Just exploring for now</option>
+        </select>
+      </label>
+
+      <label>
+        Why Fear 2 Finish?
+        <textarea name="why-f2f" rows="4"></textarea>
+      </label>
+
+      <label>
+        Anything else you want me to know?
+        <textarea name="additional-notes" rows="4"></textarea>
+      </label>
+    </fieldset>
+
+    <div class="form-disclaimer">
+      <p>By submitting this application, you understand that coaching guidance is not medical advice. Please consult your physician before beginning a new training program if you have medical concerns.</p>
+    </div>
+
+    <button type="submit" class="btn dark-btn form-submit">Submit Application</button>
+  </form>
+</section>
+
+<section class="ed ed-band">
+  <div class="ed-wrap">
+    <p class="ed-kicker">What Happens Next</p>
+    <h2>No pressure. Just a conversation.</h2>
+    <div class="ed-steps">
+      <div class="ed-step"><p class="num">STEP 01</p><h3>You apply</h3><p style="margin-top:12px">Tell Coach Ant your goal, your fear, and your season of life. Five honest minutes.</p></div>
+      <div class="ed-step"><p class="num">STEP 02</p><h3>Coach Ant replies</h3><p style="margin-top:12px">Personally, within 2 business days — with honest feedback on fit and the package he'd recommend.</p></div>
+      <div class="ed-step"><p class="num">STEP 03</p><h3>You decide</h3><p style="margin-top:12px">Start coaching, book a one-time session first, or walk away with direction. No obligation either way.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-logo">F<span>2</span>F<i></i></div>
+  <p class="footer-brand">Fear 2 Finish Endurance</p>
+  <p>Face Fear. Do The Work. Earn The Finish.</p>
+  <p class="verse">“Run with endurance.” — Hebrews 12:1</p>
+  <div class="footer-links">
+    <a href="coaching.html">Coaching</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="resources.html">Resources</a>
+    <a href="vision.html">Vision</a>
+    <a href="pillars.html">Pillars</a>
+    <a href="apply.html">Apply</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="https://www.instagram.com/fear2finishendurance" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="https://www.trainingpeaks.com/coach/ironmansmitty" target="_blank" rel="noopener noreferrer">TrainingPeaks</a>
+    <a href="mailto:ironmansmitty@fear2finishendurance.com">Email</a>
+  </div>
+  <div class="social-row" aria-label="Follow Fear 2 Finish Endurance"><a class="social-icon" href="https://www.instagram.com/fear2finishendurance" target="_blank" rel="noopener noreferrer" aria-label="Instagram @fear2finishendurance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg><span>@fear2finishendurance</span></a><a class="social-icon" href="https://www.threads.net/@fear2finishendurance" target="_blank" rel="noopener noreferrer" aria-label="Threads @fear2finishendurance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm4.7 14.6c-.7 1.5-2 2.2-3.9 2.2-2.3 0-4-1-4.9-2.8-.8-1.6-.8-3.9 0-5.6C8.8 8.4 10.4 7.4 12.7 7.3c1.2 0 2.3.3 3.2 1l-.7 1.3a4.6 4.6 0 0 0-2.4-.8c-1.6.1-2.8.8-3.4 2.1-.5 1.2-.5 3 0 4.2.6 1.3 1.8 2 3.4 2 1.2 0 2.1-.4 2.6-1.4.3-.6.4-1.3.3-2H13v-1.5h4.2c.2 1.6 0 3.1-.5 4.4z"/></svg><span>Threads</span></a><a class="social-icon" href="https://www.trainingpeaks.com/coach/ironmansmitty" target="_blank" rel="noopener noreferrer" aria-label="TrainingPeaks coach profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V9l8-6 8 6v11h-6v-7H10v7z"/></svg><span>TrainingPeaks</span></a><span class="social-icon social-soon" aria-label="Fear 2 Finish Endurance YouTube channel coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.4 12 31 31 0 0 0 23 7.2zM9.8 15.5v-7l6 3.5z"/></svg><span>YouTube — Coming Soon</span></span><a class="social-icon" href="mailto:ironmansmitty@fear2finishendurance.com" aria-label="Email Fear 2 Finish Endurance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.4L4.2 7h15.6z"/></svg><span>Email</span></a></div>
+  <p class="copyright">© 2026 Fear 2 Finish Endurance LLC. All rights reserved.</p>
+</footer>
+
+<script>
+  const menuButton = document.querySelector('.mobile-menu-toggle');
+  const mainNav = document.querySelector('#main-nav');
+
+  if (menuButton && mainNav) {
+    menuButton.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      menuButton.textContent = isOpen ? 'Close' : 'Menu';
+    });
+  }
+</script>
+<script src="site.js" defer></script>
+</body>
+</html>

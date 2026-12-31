@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Athlete Testimonials | Fear 2 Finish Endurance</title>
+  <meta name="description" content="Real athletes. Real fear. Real finish lines." />
+  <link rel="canonical" href="https://fear2finishendurance.com/testimonials" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Fear 2 Finish Endurance" />
+  <meta property="og:title" content="Athlete Testimonials | Fear 2 Finish Endurance" />
+  <meta property="og:description" content="Real athletes. Real fear. Real finish lines." />
+  <meta property="og:url" content="https://fear2finishendurance.com/testimonials" />
+  <meta property="og:image" content="https://fear2finishendurance.com/images/coach-anthony-smith.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0A0A0A" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="editorial.css" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MYF50GP6S4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-MYF50GP6S4');
+    function trackCTA(buttonName) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'cta_click', { event_category: 'CTA', event_label: buttonName });
+      }
+    }
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="header">
+  <a class="logo" href="index.html" aria-label="Fear 2 Finish Home">F<span>2</span>F<i></i></a>
+  <button class="mobile-menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">Menu</button>
+  <nav id="main-nav" aria-label="Main navigation">
+    <a href="coaching.html">Coaching</a>
+    <a href="coach.html">Meet Your Coach</a>
+    <a href="testimonials.html" aria-current="page" class="nav-active">Testimonials</a>
+    <a href="resources.html">Resources</a>
+    <a href="apply.html" class="nav-cta">Apply</a>
+  </nav>
+</header>
+
+<main id="main" class="ed">
+  <section class="ed-wrap ed-hero">
+    <p class="ed-kicker">Athlete Testimonials</p>
+    <h1>Real athletes.<br>Real finish lines.</h1>
+    <p class="ed-sub">Stories from Fear 2 Finish athletes who started scared — and finished anyway. Nothing posts here without the athlete's permission.</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:32px">
+      <a class="ed-btn" href="#share">Share Your Story</a>
+      <a class="ed-btn light" href="apply.html" style="border:1px solid #D9D9D6">Apply For Coaching</a>
+    </div>
+  </section>
+  <section class="ed-wrap">
+    <div class="ed-story-grid" id="testimonial-grid" aria-live="polite"></div>
+    <div class="ed-empty-card" id="testimonial-empty">
+      <h2>Your finish line could be the first story here.</h2>
+      <p style="max-width:620px;margin:0 auto 26px">We are collecting our first athlete testimonials now. If Fear 2 Finish coaching helped you start, keep going, or cross a finish line you once feared — tell us about it below.</p>
+      <a class="ed-btn" href="#share">Submit A Testimonial</a>
+    </div>
+    <noscript><p class="ed-empty">Enable JavaScript to view approved testimonials, or submit yours using the form below.</p></noscript>
+
+    <p class="ed-kicker">How It Works</p>
+    <h2>Submit. Review. Then it posts.</h2>
+    <div class="ed-steps">
+      <div class="ed-step"><p class="num">STEP 01</p><h3>You submit</h3><p style="margin-top:12px">Fill out the form below and tell your story in your own words.</p></div>
+      <div class="ed-step"><p class="num">STEP 02</p><h3>Coach reviews</h3><p style="margin-top:12px">Every submission is read and reviewed before anything is shared.</p></div>
+      <div class="ed-step"><p class="num">STEP 03</p><h3>Approved stories post</h3><p style="margin-top:12px">Only approved testimonials appear on this page. Your email is never published.</p></div>
+    </div>
+  </section>
+  <section class="ed-narrow" id="share">
+    <div class="ed-form-card">
+      <p class="ed-kicker">Share Your Story</p>
+      <h2>Submit a testimonial</h2>
+      <p>Tell it like you'd tell a training partner: where you started, what scared you, what changed, and what you finished. Short and honest beats polished.</p>
+      <form name="testimonial-submission" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field" class="ed-form"
+        onsubmit="if(typeof gtag==='function'){gtag('event','form_submission',{event_category:'Testimonial Form',event_label:'Testimonial Submission'});}">
+        <input type="hidden" name="form-name" value="testimonial-submission" />
+        <p class="hidden-field"><label>Don't fill this out if you're human: <input name="bot-field" /></label></p>
+        <fieldset>
+          <legend>01 · Who You Are</legend>
+          <div class="two">
+            <label>Display name *<input type="text" name="display-name" required autocomplete="name" placeholder="e.g. Jordan M."></label>
+            <label>Email (never published) *<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
+          </div>
+          <div class="two">
+            <label>City / State<input type="text" name="location" autocomplete="address-level2" placeholder="e.g. Hampton, VA"></label>
+            <label>Coaching you received
+              <select name="coaching-service">
+                <option value="">Select one</option><option>Starting Line</option><option>Foundation</option>
+                <option>Performance</option><option>Elite Transformation</option><option>Consultation</option><option>Other / not sure</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>02 · Your Story</legend>
+          <div class="two">
+            <label>Race / goal you trained for<input type="text" name="race-goal" placeholder="e.g. First IRONMAN 70.3, first marathon, first 5K"></label>
+            <label>Your rating
+              <select name="rating">
+                <option value="">Select one</option>
+                <option value="5">★★★★★ — 5 stars</option><option value="4">★★★★ — 4 stars</option><option value="3">★★★ — 3 stars</option>
+              </select>
+            </label>
+          </div>
+          <label>Headline<input type="text" name="headline" placeholder="e.g. I finally believed I could finish"></label>
+          <label>Result / achievement<input type="text" name="result" placeholder="e.g. Finished my first 70.3"></label>
+          <label>Your testimonial *<textarea name="testimonial" required minlength="40" rows="6" placeholder="Where you started, what scared you, what changed, and what you finished…"></textarea></label>
+        </fieldset>
+        <fieldset>
+          <legend>03 · Permission</legend>
+          <label class="ed-check"><input type="checkbox" name="publish-permission" required> I give Fear 2 Finish Endurance permission to publish my testimonial with my display name if approved. *</label>
+          <label class="ed-check"><input type="checkbox" name="photo-permission"> You may also contact me about using a finish-line photo with my story.</label>
+        </fieldset>
+        <button class="ed-btn" type="submit">Submit My Story</button>
+      </form>
+    </div>
+  </section>
+<a class="dm-button" href="https://www.instagram.com/fear2finishendurance" target="_blank" rel="noopener noreferrer">DM Coach Ant</a>
+</main>
+<script src="testimonials-data.js" defer></script>
+
+<footer>
+  <div class="footer-logo">F<span>2</span>F<i></i></div>
+  <p class="footer-brand">Fear 2 Finish Endurance</p>
+  <p>Face Fear. Do The Work. Earn The Finish.</p>
+  <p class="verse">“Run with endurance.” — Hebrews 12:1</p>
+  <div class="footer-links">
+    <a href="coaching.html">Coaching</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="resources.html">Resources</a>
+    <a href="vision.html">Vision</a>
+    <a href="pillars.html">Pillars</a>
+    <a href="apply.html">Apply</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="https://www.instagram.com/fear2finishendurance" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a href="https://www.trainingpeaks.com/coach/ironmansmitty" target="_blank" rel="noopener noreferrer">TrainingPeaks</a>
+    <a href="mailto:ironmansmitty@fear2finishendurance.com">Email</a>
+  </div>
+  <div class="social-row" aria-label="Follow Fear 2 Finish Endurance"><a class="social-icon" href="https://www.instagram.com/fear2finishendurance" target="_blank" rel="noopener noreferrer" aria-label="Instagram @fear2finishendurance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg><span>@fear2finishendurance</span></a><a class="social-icon" href="https://www.threads.net/@fear2finishendurance" target="_blank" rel="noopener noreferrer" aria-label="Threads @fear2finishendurance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm4.7 14.6c-.7 1.5-2 2.2-3.9 2.2-2.3 0-4-1-4.9-2.8-.8-1.6-.8-3.9 0-5.6C8.8 8.4 10.4 7.4 12.7 7.3c1.2 0 2.3.3 3.2 1l-.7 1.3a4.6 4.6 0 0 0-2.4-.8c-1.6.1-2.8.8-3.4 2.1-.5 1.2-.5 3 0 4.2.6 1.3 1.8 2 3.4 2 1.2 0 2.1-.4 2.6-1.4.3-.6.4-1.3.3-2H13v-1.5h4.2c.2 1.6 0 3.1-.5 4.4z"/></svg><span>Threads</span></a><a class="social-icon" href="https://www.trainingpeaks.com/coach/ironmansmitty" target="_blank" rel="noopener noreferrer" aria-label="TrainingPeaks coach profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V9l8-6 8 6v11h-6v-7H10v7z"/></svg><span>TrainingPeaks</span></a><span class="social-icon social-soon" aria-label="Fear 2 Finish Endurance YouTube channel coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .6 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.4 12 31 31 0 0 0 23 7.2zM9.8 15.5v-7l6 3.5z"/></svg><span>YouTube — Coming Soon</span></span><a class="social-icon" href="mailto:ironmansmitty@fear2finishendurance.com" aria-label="Email Fear 2 Finish Endurance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.4L4.2 7h15.6z"/></svg><span>Email</span></a></div>
+  <p class="copyright">© 2026 Fear 2 Finish Endurance LLC. All rights reserved.</p>
+</footer>
+
+<script src="testimonials-data.js"></script>
+<script>
+  const menuButton = document.querySelector('.mobile-menu-toggle');
+  const mainNav = document.querySelector('#main-nav');
+  if (menuButton && mainNav) {
+    menuButton.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      menuButton.textContent = isOpen ? 'Close' : 'Menu';
+    });
+  }
+</script>
+<script src="site.js" defer></script>
+</body>
+</html>
