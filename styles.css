@@ -1054,3 +1054,7 @@ body:has(.sub-nav) .ed-hero{margin-top:0!important}
 .count-box{flex:1 1 0;min-width:0}
 .count-box span{font-family:'Orbitron',Arial,sans-serif;font-weight:900;letter-spacing:2px}
 @media(max-width:640px){.countdown-grid{gap:8px}.count-box{border-radius:14px}.count-box span{font-size:24px;letter-spacing:1px}.count-box small{font-size:9px;letter-spacing:1.4px}}
+
+/* Nav Apply flush plain */
+#main-nav .nav-cta{background:none!important;box-shadow:none!important;border-radius:0;padding:0!important;height:auto;min-height:44px;color:#2DD4BF!important}
+#main-nav .nav-cta:hover{transform:none;filter:none;color:#fff!important;text-decoration:underline;text-underline-offset:5px}
