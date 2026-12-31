@@ -1031,3 +1031,11 @@ body:has(.sub-nav) .ed-hero{margin-top:0!important}
 .sub3-btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
 .sub3-btn:active{transform:scale(.98)}
 .sub3-btn:focus-visible{outline:3px solid #2DD4BF;outline-offset:3px}
+
+/* Nav Apply button alignment */
+#main-nav{align-items:center}
+#main-nav a{display:inline-flex;align-items:center;min-height:44px;line-height:1}
+#main-nav .nav-cta{display:inline-flex;align-items:center;justify-content:center;padding:0 20px;height:44px;border-radius:999px;background:linear-gradient(90deg,#1E3A5F,#0F766E);color:#fff!important;opacity:1;box-shadow:0 10px 26px rgba(15,118,110,.35);transition:all .18s ease}
+#main-nav .nav-cta:hover{transform:translateY(-2px);filter:brightness(1.12);text-decoration:none;box-shadow:0 16px 34px rgba(15,118,110,.45)}
+#main-nav .nav-cta:active{transform:scale(.98)}
+@media(max-width:900px){#main-nav .nav-cta{width:100%;margin-top:10px}}
