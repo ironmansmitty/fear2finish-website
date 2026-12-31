@@ -969,3 +969,18 @@ nav a,.btn,.ed-btn,.ed-acc-btn,summary{min-height:44px}
 .nav-menu a:hover,.nav-menu a:focus-visible{background:#1E3A5F;color:#2DD4BF!important;text-decoration:none}
 .nav-dropdown:hover .nav-menu,.nav-dropdown:focus-within .nav-menu{display:block}
 @media(max-width:900px){.nav-dropdown{display:block}.nav-menu{position:static;display:block;background:transparent;border:0;box-shadow:none;padding:0 0 0 18px}}
+
+/* Nav dropdown fix v42 */
+.nav-dropdown{position:relative;display:inline-flex;align-items:center;padding:10px 0}
+.nav-dropdown>a{white-space:nowrap}
+.nav-menu{display:none;position:absolute;top:calc(100% + 6px);left:50%;transform:translateX(-50%);background:#111;border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:8px;min-width:210px;z-index:300;box-shadow:0 22px 48px rgba(0,0,0,.45)}
+.nav-menu::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
+.nav-menu a{display:block;padding:12px 16px;border-radius:9px;color:#fff!important;opacity:1;font-size:12px;white-space:nowrap;text-align:left}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:#1E3A5F;color:#2DD4BF!important;text-decoration:none}
+.nav-dropdown:hover .nav-menu,.nav-dropdown:focus-within .nav-menu{display:block}
+.header{overflow:visible}
+@media(max-width:900px){
+ .nav-dropdown{display:block;padding:0}
+ .nav-menu{position:static;transform:none;display:block;background:transparent;border:0;box-shadow:none;padding:2px 0 8px 18px;min-width:0}
+ .nav-menu a{padding:9px 0;font-size:12px;opacity:.85}
+}
