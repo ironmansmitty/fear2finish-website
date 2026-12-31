@@ -59,13 +59,13 @@
   <section class="ed-wrap ed-hero">
     <p class="ed-kicker">One-Time Sessions</p>
     <h1>Book a consultation.</h1>
-    <p class="ed-sub">Not ready for full coaching? Start here. Pick your session, tell Coach Ant when you're available, and you'll get a confirmation with your payment link and call details. No payment due until your time is confirmed.</p>
+    <p class="ed-sub">Not ready for full coaching? Start here. Pick your session, pick a time on his calendar, and pay securely. Confirmation and your video link arrive by email instantly.</p>
   </section>
 
   <section class="ed-wrap">
     <p class="ed-kicker">Step 1 · Pick Your Session</p>
     <div class="ed-sessions" role="group" aria-label="Choose a session">
-      <button type="button" class="ed-session is-selected" data-session="30-Minute Consultation — $40">
+      <button type="button" class="ed-session is-selected" data-session="30-Minute Consultation — $40" data-cal="https://cal.com/anthony-smith-ajlnfg/30-minute-consultation">
         <span class="dur">30 Minutes · Video Call</span>
         <h3>30-Minute Consultation</h3>
         <p class="price">$40</p>
@@ -73,7 +73,7 @@
         <ul><li>Beginner guidance</li><li>Training direction</li><li>Mindset + next steps</li></ul>
         <span class="pick">✓ Selected</span>
       </button>
-      <button type="button" class="ed-session" data-session="Beginner Triathlon Setup — $75">
+      <button type="button" class="ed-session" data-session="Beginner Triathlon Setup — $75" data-cal="https://cal.com/anthony-smith-ajlnfg/beginner-triathlon-setup">
         <span class="dur">60 Minutes · Video Call</span>
         <h3>Beginner Triathlon Setup</h3>
         <p class="price">$75</p>
@@ -81,7 +81,7 @@
         <ul><li>Equipment essentials</li><li>Swim / bike / run basics</li><li>Race prep + confidence</li></ul>
         <span class="pick">Select Session</span>
       </button>
-      <button type="button" class="ed-session" data-session="Race Strategy Consultation — $99">
+      <button type="button" class="ed-session" data-session="Race Strategy Consultation — $99" data-cal="https://cal.com/anthony-smith-ajlnfg/race-strategy-consultation">
         <span class="dur">60 Minutes · Video Call</span>
         <h3>Race Strategy Consultation</h3>
         <p class="price">$99</p>
@@ -95,39 +95,25 @@
   <section class="ed-wrap">
     <div class="ed-book-grid">
       <div class="ed-form-card" style="margin:0">
-        <p class="ed-kicker">Step 2 · Your Details</p>
-        <h2>Request your session</h2>
-        <p>Coach Ant replies personally to confirm your time.</p>
-        <form name="consultation-request" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field" class="ed-form"
-          onsubmit="if(typeof gtag==='function'){gtag('event','form_submission',{event_category:'Consultation',event_label:'Booking Request'});}">
-          <input type="hidden" name="form-name" value="consultation-request" />
-          <p class="hidden-field"><label>Don't fill this out if you're human: <input name="bot-field" /></label></p>
-          <div class="two">
-            <label>Name *<input type="text" name="name" required autocomplete="name" placeholder="Your name"></label>
-            <label>Email *<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
-          </div>
-          <label>Session *
-            <select name="session" id="session-select" required>
-              <option selected>30-Minute Consultation — $40</option>
-              <option>Beginner Triathlon Setup — $75</option>
-              <option>Race Strategy Consultation — $99</option>
-            </select>
-          </label>
-          <label>Preferred days / times *<textarea name="availability" required rows="3" placeholder="e.g. Weekday evenings after 6 PM ET, Saturday mornings"></textarea></label>
-          <label>What do you want to cover?<textarea name="notes" rows="4" placeholder="Your goal race, biggest fear, questions…"></textarea></label>
-          <button class="ed-btn" type="submit">Request My Session</button>
-        </form>
+        <p class="ed-kicker">Step 2 · Book &amp; Pay</p>
+        <h2 id="book-pay-title">30-Minute Consultation — $40</h2>
+        <p>Pick a real time on Coach Ant's calendar and pay securely through Stripe. Confirmation and video link arrive by email instantly.</p>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:28px">
+          <a class="ed-btn" id="book-pay-btn" href="https://cal.com/anthony-smith-ajlnfg/30-minute-consultation" target="_blank" rel="noopener noreferrer" onclick="trackCTA('Cal Book Pay')">Book &amp; Pay →</a>
+          <a class="ed-btn ghost" href="apply.html">Apply For Coaching Instead</a>
+        </div>
+        <p class="ed-note" style="margin-top:26px">Free reschedule with 24 hours' notice. See <a href="terms.html" style="color:#1E3A5F;font-weight:900">Terms</a>.</p>
       </div>
       <aside class="ed-book-note">
         <p class="ed-kicker" style="color:#7FA6D8">How It Works</p>
         <h3>Simple, personal, no pressure.</h3>
         <ol>
           <li>Pick your session above.</li>
-          <li>Tell Coach Ant when you're available.</li>
-          <li>Get a confirmation with your payment link + call details.</li>
+          <li>Choose a time and pay securely.</li>
+          <li>Get confirmation + video link by email.</li>
           <li>Show up. Leave with a plan.</li>
         </ol>
-        <p>No payment is due until your time is confirmed. Free reschedule with 24 hours' notice — see <a href="terms.html" style="color:#7FA6D8">Terms</a>. Need full coaching instead? <a href="apply.html" style="color:#7FA6D8;font-weight:900">Apply here →</a></p>
+        <p>Need full coaching instead? <a href="apply.html" style="color:#7FA6D8;font-weight:900">Apply here →</a></p>
         <p class="verse-line">“Run with endurance.” — Hebrews 12:1</p>
       </aside>
     </div>
@@ -135,13 +121,13 @@
 <script>
   (function(){
     var cards=document.querySelectorAll('.ed-session');
-    var select=document.getElementById('session-select');
+    var select=null; var title=document.getElementById('book-pay-title'); var btn=document.getElementById('book-pay-btn');
     cards.forEach(function(card){
       card.addEventListener('click',function(){
         cards.forEach(function(c){c.classList.remove('is-selected');c.querySelector('.pick').textContent='Select Session';});
         card.classList.add('is-selected');
         card.querySelector('.pick').textContent='✓ Selected';
-        if(select) select.value=card.dataset.session;
+        if(title) title.textContent=card.dataset.session; if(btn) btn.href=card.dataset.cal;
       });
     });
     if(select) select.addEventListener('change',function(){
