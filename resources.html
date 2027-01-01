@@ -636,12 +636,10 @@
         <h2>Get the weekly article.</h2>
         <p>One practical endurance article every Wednesday — swim, bike, run, fueling, mindset. No spam. Unsubscribe anytime.</p>
       </div>
-      <form name="resource-subscribers" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field"
+      <form action="https://app.kit.com/forms/10431171/subscriptions" method="post"
         onsubmit="if(typeof gtag==='function'){gtag('event','form_submission',{event_category:'Resource Signup',event_label:'Weekly Article'});}">
-        <input type="hidden" name="form-name" value="resource-subscribers" />
-        <p class="hidden-field"><label>Don't fill this out if you're human: <input name="bot-field" /></label></p>
         <label class="sr-only" for="signup-email">Email address</label>
-        <input id="signup-email" type="email" name="email" required placeholder="you@example.com" autocomplete="email" />
+        <input id="signup-email" type="email" name="email_address" required placeholder="you@example.com" autocomplete="email" />
         <button class="ed-btn" type="submit">Send Me Wednesdays</button>
       </form>
     </section>
