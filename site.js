@@ -171,7 +171,9 @@
   function matches(card) {
     var cats = (card.dataset.category || '').split(/\s+/);
     var hay = ((card.dataset.search || '') + ' ' + card.textContent).toLowerCase();
-    return (filter === 'all' || cats.indexOf(filter) !== -1) &&
+    var savedSlugs=[];try{savedSlugs=JSON.parse(localStorage.getItem('f2f-saved'))||[]}catch(e){}
+    var slug=(card.getAttribute('href')||'').split('/').pop();
+    return ((filter === 'all' || cats.indexOf(filter) !== -1) || (filter === 'saved' && savedSlugs.indexOf(slug) !== -1)) &&
            (!query || hay.indexOf(query) !== -1);
   }
   function render() {
