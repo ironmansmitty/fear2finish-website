@@ -109,7 +109,7 @@ var rp=document.getElementById('race-planner-btn');
 if(rp){
  rp.addEventListener('click',function(){
   var dateVal=document.getElementById('rp-date').value,name=document.getElementById('rp-name').value||'Race Day';
-  var out=document.getElementById('rp-out');
+  var out=document.getElementById('planner-out');
   if(!dateVal){out.innerHTML='Pick your race date first.';return}
   var race=new Date(dateVal+'T07:00:00'),now=new Date();
   var daysOut=Math.ceil((race-now)/86400000),weeks=Math.floor(daysOut/7);

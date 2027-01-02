@@ -37,9 +37,9 @@
 @media print{header,footer,.dm-button,.eng-result-actions,.sub-nav{display:none!important}}
 
 .eng-path{border:0;color:#fff;position:relative;overflow:hidden;padding:30px}
-.eng-path:nth-child(1){background:linear-gradient(150deg,#064E3B,#0F766E 70%,#14B8A6)}
-.eng-path:nth-child(2){background:linear-gradient(150deg,#1E3A5F,#2563EB 70%,#3B82F6)}
-.eng-path:nth-child(3){background:linear-gradient(150deg,#4C1D95,#7C3AED 70%,#8B5CF6)}
+.eng-path:nth-child(1){background:linear-gradient(150deg,#064E3B,#0F766E 70%,#0D9488)}
+.eng-path:nth-child(2){background:linear-gradient(150deg,#1E3A5F,#2563EB 70%,#1D4ED8)}
+.eng-path:nth-child(3){background:linear-gradient(150deg,#4C1D95,#7C3AED 70%,#6D28D9)}
 .eng-path h3{font-size:26px;font-style:italic;text-transform:uppercase;letter-spacing:.5px}
 .eng-path ol{line-height:1.5;padding-left:22px}
 .eng-path li{margin:10px 0}
@@ -58,3 +58,9 @@
 .paths-strip b{font-size:19px}
 .paths-strip span{color:#3F4C5C}
 .paths-strip .go{background:linear-gradient(92deg,#0F766E,#14B8A6);color:#fff;box-shadow:0 10px 24px rgba(20,184,166,.35)}
+/* responsive safeguards */
+html,body{overflow-x:hidden}
+img,video,iframe{max-width:100%}
+.eng-btn,.eng-card a,.paths-strip .go{min-height:44px}
+.eng-form input,.eng-form select,.eng-form textarea{font-size:16px}
+@media(max-width:640px){.eng-days{grid-template-columns:1fr}.eng-card{padding:20px}.paths-strip{padding:18px}}
