@@ -125,7 +125,17 @@
       .reveal{opacity:1;transform:none;transition:none}
       .product-card,.silhouette,.stage-logo,.buy-btn,.shop-faq{transition:none}
     }
-  </style>
+  .product-photo{width:100%;height:100%;object-fit:cover;display:block}
+    .gallery-open{cursor:pointer;position:relative}
+    .view-hint{position:absolute;bottom:12px;right:12px;background:rgba(10,10,10,.72);color:#fff;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:7px 12px;border-radius:999px}
+    .gallery-modal{position:fixed;inset:0;background:rgba(5,8,14,.92);z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
+    .gallery-modal.open{display:flex}
+    .gallery-box{background:#0A0A0A;border:1px solid rgba(255,255,255,.14);border-radius:24px;max-width:560px;width:100%;padding:18px;text-align:center;color:#fff}
+    .gallery-box img{width:100%;border-radius:16px;max-height:62vh;object-fit:contain;background:#fff}
+    .gallery-nav{display:flex;justify-content:space-between;align-items:center;margin:14px 0}
+    .gallery-nav button{background:rgba(255,255,255,.12);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:20px;cursor:pointer}
+    .gallery-close{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:30px;cursor:pointer}
+    </style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -157,8 +167,8 @@
   <section class="shop-wrap shop-section" aria-label="Products">
     <div class="shop-head reveal">
       <p class="ed-kicker">First Drop</p>
-      <h2>Three Pieces.<br>Zero Excuses.</h2>
-      <p>The starter kit for the Fear 2 Finish community — a hat for race day, a tee for every day, and socks that go the distance.</p>
+      <h2>Wear The<br>Finish Line.</h2>
+      <p>Performance gear for the Fear 2 Finish community — built to run in, rooted in scripture. Tap any product to see every angle.</p>
     </div>
 
     <div class="product-grid">
@@ -188,21 +198,12 @@
       </article>
 
       <article class="product-card reveal d2">
-        <div class="product-stage stage-tee">
-          <span class="badge soon">Opening Soon</span>
-          <svg class="silhouette" viewBox="0 0 320 240" role="img" aria-label="Black F2F logo tee">
-            <path d="M118 34 L64 52 L34 112 L82 128 L82 212 L238 212 L238 128 L286 112 L256 52 L202 34 C196 56 178 66 160 66 C142 66 124 56 118 34 Z" fill="#1B2432"/>
-            <path d="M118 34 L64 52 L34 112 L82 128 L82 212 L160 212 L160 66 C142 66 124 56 118 34 Z" fill="#232F42"/>
-            <path d="M118 34 C124 56 142 66 160 66 C178 66 196 56 202 34 L188 28 C182 44 172 50 160 50 C148 50 138 44 132 28 Z" fill="#0A0A0A"/>
-            <path d="M82 196 L238 196 L238 212 L82 212 Z" fill="#101724"/>
-          </svg>
-          <img class="stage-logo" src="F2F%20logo%20transparent.png" alt="" aria-hidden="true" width="460" height="176">
-        </div>
+        <div class="product-stage stage-tee gallery-open" data-images="https://cdn.printful.me/t/quick-stores/variants/w5a/219925376b383d294bf46__90|https://cdn.printful.me/t/quick-stores/variants/w5a/219925376b383d29711d4__90" data-title="F2F Performance Running Tee — Hebrews 12:1" data-price="$38" data-url="https://fear2finish.printful.me/product/f2f-performance-running-tee-hebrews-121" role="button" tabindex="0" aria-label="View F2F Performance Running Tee — Hebrews 12:1 gallery"><img class="product-photo" src="https://cdn.printful.me/t/quick-stores/variants/w5a/219925376b383d294bf46__90" alt="F2F Performance Running Tee front" loading="lazy"><span class="view-hint">Tap to view</span></div>
         <div class="product-body">
           <p class="product-tag">Everyday Uniform</p>
-          <h3>F2F Logo Tee</h3>
-          <p class="desc">Premium black tee with the F2F logo across the chest. Soft enough for the couch, sharp enough for the shakeout run and the post-race photo.</p>
-          <ul class="product-meta"><li>Black</li><li>Premium tee</li><li>Sizes S–2XL</li></ul>
+          <h3>F2F Performance Running Tee</h3>
+          <p class="desc">Moisture-wicking performance tee — logo on the chest, “Let us run with endurance” curved under the back collar. Hebrews 12:1. Built to actually run in.</p>
+          <ul class="product-meta"><li>Black</li><li>Performance polyester</li><li>Hebrews 12:1</li><li>Sizes S–2XL</li></ul>
           <div class="product-foot">
             <div class="price">$38<small>Made to order</small></div>
             <a class="buy-btn" href="https://fear2finish.printful.me/product/f2f-performance-running-tee-hebrews-121" target="_blank" rel="noopener noreferrer" data-shop-link="tee" onclick="trackCTA('Shop Buy Tee')">Buy The Tee</a>
@@ -211,18 +212,7 @@
       </article>
 
       <article class="product-card reveal d3">
-        <div class="product-stage stage-socks">
-          <span class="badge soon">Opening Soon</span>
-          <svg class="silhouette" viewBox="0 0 320 240" role="img" aria-label="Black F2F running socks">
-            <path d="M96 26 L150 26 L150 128 C150 146 158 156 172 166 C192 180 196 204 178 218 C160 232 128 226 114 204 L96 176 Z" fill="#232F42"/>
-            <path d="M176 26 L230 26 L230 128 C230 146 238 156 252 166 C272 180 276 204 258 218 C240 232 208 226 194 204 L176 176 Z" fill="#1B2432"/>
-            <path d="M96 26 L150 26 L150 48 L96 48 Z" fill="#2DD4BF" opacity=".8"/>
-            <path d="M176 26 L230 26 L230 48 L176 48 Z" fill="#2DD4BF" opacity=".55"/>
-            <path d="M114 204 C128 226 160 232 178 218 C186 212 190 202 188 192 C168 206 134 204 114 204 Z" fill="#101724"/>
-            <path d="M194 204 C208 226 240 232 258 218 C266 212 270 202 268 192 C248 206 214 204 194 204 Z" fill="#0A0A0A"/>
-          </svg>
-          <img class="stage-logo" src="F2F%20logo%20transparent.png" alt="" aria-hidden="true" width="460" height="176">
-        </div>
+        <div class="product-stage stage-socks gallery-open" data-images="https://cdn.printful.me/t/quick-stores/variants/w5a/219927096b3839711a498__90" data-title="F2F Running Socks" data-price="$18" data-url="https://fear2finish.printful.me/product/f2f-running-socks" role="button" tabindex="0" aria-label="View F2F Running Socks gallery"><img class="product-photo" src="https://cdn.printful.me/t/quick-stores/variants/w5a/219927096b3839711a498__90" alt="F2F Running Socks" loading="lazy"><span class="view-hint">Tap to view</span></div>
         <div class="product-body">
           <p class="product-tag">Long-Run Ready</p>
           <h3>F2F Running Socks</h3>
@@ -234,9 +224,23 @@
           </div>
         </div>
       </article>
+
+      <article class="product-card reveal d1">
+        <div class="product-stage stage-tee gallery-open" data-images="https://cdn.printful.me/t/quick-stores/variants/w5a/219940196b383f6c08be0__90|https://cdn.printful.me/t/quick-stores/variants/w5a/219940196b383f6c286db__90" data-title="F2F Hoodie — Isaiah 40:31" data-price="$58" data-url="https://fear2finish.printful.me/product/f2f-hoodie-isaiah-4031" role="button" tabindex="0" aria-label="View F2F Hoodie — Isaiah 40:31 gallery"><img class="product-photo" src="https://cdn.printful.me/t/quick-stores/variants/w5a/219940196b383f6c08be0__90" alt="F2F Hoodie front" loading="lazy"><span class="view-hint">Tap to view</span></div>
+        <div class="product-body">
+          <p class="product-tag">Run And Not Be Weary</p>
+          <h3>F2F Hoodie — Isaiah 40:31</h3>
+          <p class="desc">Black hoodie, F2F logo front, “They shall run and not be weary” across the back. For early mornings, cold starts, and finish-line chills.</p>
+          <ul class="product-meta"><li>Black</li><li>Sizes S–2XL</li><li>Isaiah 40:31</li></ul>
+          <div class="product-foot">
+            <div class="price">$58<small>Made to order</small></div>
+            <a class="buy-btn" href="https://fear2finish.printful.me/product/f2f-hoodie-isaiah-4031" target="_blank" rel="noopener noreferrer" data-shop-link="hoodie" onclick="trackCTA('Shop Buy Hoodie')">Buy The Hoodie</a>
+          </div>
+        </div>
+      </article>
     </div>
 
-    <p class="shop-note reveal"><b>Opening soon.</b> Checkout is being wired up now — join the Wednesday list below and you will be first to know the moment the shop goes live.</p>
+    <p class="shop-note reveal"><b>Now live.</b> Every piece is made to order and ships in the US. Tap a product to flip through front and back views.</p>
   </section>
 
   <section class="shop-wrap shop-section" aria-label="How it works">
@@ -384,5 +388,25 @@
   })();
 </script>
 <script src="site.js?v=47" defer></script>
+<div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="Product gallery">
+  <button class="gallery-close" id="galleryClose" aria-label="Close">&times;</button>
+  <div class="gallery-box">
+    <img id="galleryImg" src="" alt="Product view">
+    <div class="gallery-nav"><button id="galleryPrev" aria-label="Previous view">&#8249;</button><span id="galleryCount"></span><button id="galleryNext" aria-label="Next view">&#8250;</button></div>
+    <h3 id="galleryTitle" style="margin:4px 0"></h3><p id="galleryPrice" style="color:#7FA6D8;font-weight:900"></p>
+    <a class="buy-btn" id="galleryBuy" href="#" target="_blank" rel="noopener noreferrer">Buy Now</a>
+  </div>
+</div>
+<script>
+(function(){var m=document.getElementById('galleryModal'),img=document.getElementById('galleryImg'),imgs=[],i=0;
+function show(){img.src=imgs[i];document.getElementById('galleryCount').textContent=(i+1)+' / '+imgs.length;}
+document.querySelectorAll('.gallery-open').forEach(function(el){function open(){imgs=el.dataset.images.split('|');i=0;document.getElementById('galleryTitle').textContent=el.dataset.title;document.getElementById('galleryPrice').textContent=el.dataset.price;document.getElementById('galleryBuy').href=el.dataset.url;show();m.classList.add('open');}
+el.addEventListener('click',open);el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});});
+document.getElementById('galleryPrev').onclick=function(){i=(i-1+imgs.length)%imgs.length;show();};
+document.getElementById('galleryNext').onclick=function(){i=(i+1)%imgs.length;show();};
+document.getElementById('galleryClose').onclick=function(){m.classList.remove('open');};
+m.addEventListener('click',function(e){if(e.target===m)m.classList.remove('open');});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')m.classList.remove('open');});})();
+</script>
 </body>
 </html>
