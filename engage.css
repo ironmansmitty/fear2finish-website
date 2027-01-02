@@ -53,3 +53,8 @@
 
 .eng-path h3{color:#fff}
 .eng-path li,.eng-path ol{color:#fff}
+
+.paths-strip{background:linear-gradient(92deg,#EEF6FF,#E0F7F3 60%,#FFF7E6);color:#0A0A0A;border:1px solid #DCE8F5;box-shadow:0 12px 32px rgba(10,20,40,.08)}
+.paths-strip b{font-size:19px}
+.paths-strip span{color:#3F4C5C}
+.paths-strip .go{background:linear-gradient(92deg,#0F766E,#14B8A6);color:#fff;box-shadow:0 10px 24px rgba(20,184,166,.35)}
